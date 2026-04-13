@@ -1,0 +1,2 @@
+Frontend: https://github.com/ManuelCaceresDuocUC/Proyecto-POS
+Backend: https://github.com/ManuelCaceresDuocUC/Backend-POS
